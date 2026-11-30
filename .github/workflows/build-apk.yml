@@ -55,7 +55,26 @@ jobs:
           chmod +x gradlew
 
       - name: Build Debug APK
-        run: ./gradlew assembleDebug --no-daemon --stacktrace
+        run: |
+          ./gradlew assembleDebug --no-daemon --stacktrace > build.log 2>&1 || {
+            echo "=== Kotlin errors ==="
+            grep -E "^e: " build.log | head -20
+            grep -E "^e: " build.log | head -8 | while IFS= read -r l; do
+              echo "::error::${l//'%'/'%25'}"
+            done
+            echo "=== What went wrong ==="
+            grep -A 6 "What went wrong" build.log | head -20
+            tail -40 build.log >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          }
+
+      - name: Upload build log on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-log
+          path: build.log
+          retention-days: 7
 
       - name: Upload app-debug.apk Artifact
         uses: actions/upload-artifact@v4
