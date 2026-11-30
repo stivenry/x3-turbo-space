@@ -23,11 +23,23 @@ jobs:
 
       # El SDK de Android ya viene preinstalado en ubuntu-latest (ANDROID_HOME);
       # android-actions/setup-android@v3 falla en los runners actuales (Node 20 deprecado).
-      - name: Accept Android SDK licenses
-        run: yes | sdkmanager --licenses > /dev/null 2>&1 || true
-
-      - name: Install required SDK packages
-        run: sdkmanager "platform-tools" "platforms;android-34" "build-tools;34.0.0"
+      - name: Accept licenses and install SDK packages
+        run: |
+          SDKMANAGER="$(command -v sdkmanager || true)"
+          if [ -z "$SDKMANAGER" ]; then
+            SDKMANAGER="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          fi
+          echo "Usando sdkmanager: $SDKMANAGER (ANDROID_HOME=$ANDROID_HOME)"
+          if [ ! -x "$SDKMANAGER" ]; then
+            echo "::error::sdkmanager no encontrado; listado de ANDROID_HOME:"
+            ls -R "$ANDROID_HOME" | head -50
+            exit 1
+          fi
+          yes | "$SDKMANAGER" --licenses > /dev/null 2>&1 || true
+          "$SDKMANAGER" "platform-tools" "platforms;android-34" "build-tools;34.0.0" || {
+            echo "::error::fallo instalando paquetes SDK"
+            exit 1
+          }
 
       - name: Set up Gradle 8.7
         uses: gradle/actions/setup-gradle@v4
