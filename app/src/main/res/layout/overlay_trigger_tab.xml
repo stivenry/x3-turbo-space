@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/tab_container"
+    android:layout_width="38dp"
+    android:layout_height="78dp"
+    android:background="@drawable/overlay_tab_bg"
+    android:clickable="true"
+    android:elevation="14dp"
+    android:focusable="false"
+    android:padding="6dp">
+
+    <ImageView
+        android:id="@+id/tab_icon"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_gravity="center"
+        android:contentDescription="@string/app_name"
+        android:src="@drawable/ic_turbo_bolt" />
+
+</FrameLayout>

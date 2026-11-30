@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">X3 Turbo Space</string>
+    <string name="overlay_channel_name">X3 Turbo HUD &amp; Telemetría</string>
+    <string name="overlay_channel_desc">Mantiene activos el panel flotante in-game y el Crosshair.</string>
+</resources>

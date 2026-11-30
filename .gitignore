@@ -1,0 +1,12 @@
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+captures/
+*.apk
+*.aab
+
+# archivo local del usuario
+X3TurboSpace_mejorado.zip

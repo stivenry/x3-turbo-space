@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/panel_root"
+    android:layout_width="310dp"
+    android:layout_height="wrap_content"
+    android:background="@drawable/overlay_panel_bg"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/panel_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="X3 TURBO SPACE"
+            android:textColor="@color/turbo_red"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/panel_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="6dp"
+            android:text="00:00"
+            android:textColor="@color/turbo_text_secondary"
+            android:textSize="11sp" />
+
+        <Button
+            android:id="@+id/btn_close_panel"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:background="@android:color/transparent"
+            android:minWidth="0dp"
+            android:minHeight="0dp"
+            android:padding="0dp"
+            android:text="X"
+            android:textColor="@color/turbo_text_secondary"
+            android:textSize="15sp" />
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="6dp"
+        android:layout_marginBottom="8dp"
+        android:background="#33FF1E42" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@drawable/overlay_chip_bg"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="6dp">
+
+            <TextView
+                android:id="@+id/val_fps"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="120"
+                android:textColor="@color/turbo_green"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/lbl_fps"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="FPS Real"
+                android:textColor="@color/turbo_text_secondary"
+                android:textSize="9sp" />
+        </LinearLayout>
+
+        <View android:layout_width="6dp" android:layout_height="1dp" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@drawable/overlay_chip_bg"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="6dp">
+
+            <TextView
+                android:id="@+id/val_temp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="36C"
+                android:textColor="@color/turbo_amber"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Kryo 470"
+                android:textColor="@color/turbo_text_secondary"
+                android:textSize="9sp" />
+        </LinearLayout>
+
+        <View android:layout_width="6dp" android:layout_height="1dp" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@drawable/overlay_chip_bg"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="6dp">
+
+            <TextView
+                android:id="@+id/val_ping"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="28ms"
+                android:textColor="@color/turbo_cyan"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ping"
+                android:textColor="@color/turbo_text_secondary"
+                android:textSize="9sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/val_ram"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="RAM: 4.2/8.0 GB"
+            android:textColor="@color/turbo_text_secondary"
+            android:textSize="10sp" />
+
+        <TextView
+            android:id="@+id/val_battery"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bat: 34C"
+            android:textColor="@color/turbo_text_secondary"
+            android:textSize="10sp" />
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="8dp"
+        android:background="#20FFFFFF" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="PERFIL DE RENDIMIENTO"
+        android:textColor="@color/turbo_text_primary"
+        android:textSize="10sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btn_profile_eco"
+            android:layout_width="0dp"
+            android:layout_height="32dp"
+            android:layout_weight="1"
+            android:background="@drawable/overlay_chip_bg"
+            android:text="ECO"
+            android:textColor="@color/turbo_text_secondary"
+            android:textSize="10sp" />
+
+        <View android:layout_width="4dp" android:layout_height="1dp" />
+
+        <Button
+            android:id="@+id/btn_profile_balanced"
+            android:layout_width="0dp"
+            android:layout_height="32dp"
+            android:layout_weight="1"
+            android:background="@drawable/overlay_chip_bg"
+            android:text="BAL"
+            android:textColor="@color/turbo_cyan"
+            android:textSize="10sp" />
+
+        <View android:layout_width="4dp" android:layout_height="1dp" />
+
+        <Button
+            android:id="@+id/btn_profile_diablo"
+            android:layout_width="0dp"
+            android:layout_height="32dp"
+            android:layout_weight="1"
+            android:background="@drawable/overlay_chip_bg"
+            android:text="DIABLO"
+            android:textColor="@color/turbo_red"
+            android:textSize="10sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="TASA HZ (POCO X3)"
+            android:textColor="@color/turbo_text_primary"
+            android:textSize="10sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btn_hz_60"
+            android:layout_width="48dp"
+            android:layout_height="28dp"
+            android:background="@drawable/overlay_chip_bg"
+            android:text="60Hz"
+            android:textColor="@color/turbo_text_secondary"
+            android:textSize="10sp" />
+
+        <View android:layout_width="4dp" android:layout_height="1dp" />
+
+        <Button
+            android:id="@+id/btn_hz_90"
+            android:layout_width="48dp"
+            android:layout_height="28dp"
+            android:background="@drawable/overlay_chip_bg"
+            android:text="90Hz"
+            android:textColor="@color/turbo_text_secondary"
+            android:textSize="10sp" />
+
+        <View android:layout_width="4dp" android:layout_height="1dp" />
+
+        <Button
+            android:id="@+id/btn_hz_120"
+            android:layout_width="48dp"
+            android:layout_height="28dp"
+            android:background="@drawable/overlay_chip_bg"
+            android:text="120Hz"
+            android:textColor="@color/turbo_red"
+            android:textSize="10sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="8dp"
+        android:background="#20FFFFFF" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btn_toggle_crosshair"
+            android:layout_width="0dp"
+            android:layout_height="32dp"
+            android:layout_weight="1"
+            android:background="@drawable/overlay_chip_bg"
+            android:text="Mira Cross"
+            android:textColor="@color/turbo_cyan"
+            android:textSize="10sp" />
+
+        <View android:layout_width="4dp" android:layout_height="1dp" />
+
+        <Button
+            android:id="@+id/btn_clean_ram"
+            android:layout_width="0dp"
+            android:layout_height="32dp"
+            android:layout_weight="1"
+            android:background="@drawable/overlay_chip_bg"
+            android:text="Limpiar RAM"
+            android:textColor="@color/turbo_green"
+            android:textSize="10sp" />
+
+        <View android:layout_width="4dp" android:layout_height="1dp" />
+
+        <Button
+            android:id="@+id/btn_screenshot"
+            android:layout_width="0dp"
+            android:layout_height="32dp"
+            android:layout_weight="1"
+            android:background="@drawable/overlay_chip_bg"
+            android:text="Captura"
+            android:textColor="@color/turbo_text_primary"
+            android:textSize="10sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btn_compile_art"
+            android:layout_width="0dp"
+            android:layout_height="30dp"
+            android:layout_weight="1"
+            android:background="@drawable/overlay_chip_bg"
+            android:text="Compilar ART"
+            android:textColor="@color/turbo_amber"
+            android:textSize="9sp" />
+
+        <View android:layout_width="4dp" android:layout_height="1dp" />
+
+        <Button
+            android:id="@+id/btn_record"
+            android:layout_width="0dp"
+            android:layout_height="30dp"
+            android:layout_weight="1"
+            android:background="@drawable/overlay_chip_bg"
+            android:text="Grabar Clip"
+            android:textColor="@color/turbo_text_secondary"
+            android:textSize="9sp" />
+    </LinearLayout>
+</LinearLayout>

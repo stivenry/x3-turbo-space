@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="turbo_black">#05070A</color>
+    <color name="turbo_surface">#0D1117</color>
+    <color name="turbo_surface_elevated">#161B22</color>
+    <color name="turbo_red">#FF1E42</color>
+    <color name="turbo_cyan">#00E5FF</color>
+    <color name="turbo_amber">#FFB300</color>
+    <color name="turbo_green">#00E676</color>
+    <color name="turbo_text_primary">#F0F6FC</color>
+    <color name="turbo_text_secondary">#8B949E</color>
+</resources>
