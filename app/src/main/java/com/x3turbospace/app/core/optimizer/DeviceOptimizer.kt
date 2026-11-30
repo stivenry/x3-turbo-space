@@ -138,7 +138,8 @@ class DeviceOptimizer(
         val userHz = readSystemSetting("user_refresh_rate", shizukuAvailable)
         val pointerSpeed = readSystemSetting("pointer_speed", shizukuAvailable)
         val longPress = runCatching {
-            Settings.Secure.getString(resolver, Settings.Secure.LONG_PRESS_TIMEOUT)
+            // LONG_PRESS_TIMEOUT es @hide en el SDK publico; se usa la clave literal
+            Settings.Secure.getString(resolver, "long_press_timeout")
         }.getOrNull()
 
         val brightnessMode = runCatching {
